@@ -1,4 +1,4 @@
-What's Cookin' is a Benefit Corporation, with a mission of building communities through meal sharing and more.  [full mission statement](Mission)
+What's Cookin' is a Benefit Corporation, with a mission of building communities through meal sharing and more.  [full mission statement](2 Mission)
 
 Website: [whatscookin.us](https://whatscookin.us)
 
