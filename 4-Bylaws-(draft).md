@@ -12,12 +12,12 @@
 
 **3 - maintain core principles**
 
-          * mutual benefit
-          * respecting users' intentions
-          * being driven by our and our users core values rather than necessarily maximizing profitability
-          * full transparency
+  * mutual benefit
+  * respecting users' intentions
+  * being driven by our and our users core values rather than necessarily maximizing profitability
+  * full transparency
 
-*4 - minimize control, micromanagement and overhead*
+**4 - minimize control, micromanagement and overhead**
 
 
 ## How - Overview/Principles
@@ -36,17 +36,17 @@ and can be overridden by a supermajority vote of some kind
 
 execs are different from leads in that they can 
    - add/remove people from the system
-   - approve hours****
+   - approve hours
    - propose high-level plans ie overall budgets
 
 active team members weighted vote
 
    - majority needed to approve quarterly budgets and exec changes
-   - board of directories can veto a vote, but cannot enforce a specific decision
+   - board of directors can veto a vote, but cannot enforce a specific decision
    - 3/4 weighted vote can override a board veto
 
 Votes should have email notification to the email originally recorded in slicingpie
-   - bindingvotes (vote of confidence, changes to executive team) must have 7 day notice + min 24 hr voting period
+   - binding votes (vote of confidence, changes to executive team) must have 7 day notice + min 24 hr voting period
    - nonbinding votes may occur at any time
    - any exec or any group with > 10% total slices may call for a vote
 
@@ -58,7 +58,7 @@ Inactive members vote at 10%
 
 Norms - generally 
 
-   Feedback should occur frequently
-   Votes should occur infrequently - normally 1/quarter at most
+   - Feedback should occur frequently
+   - Votes should occur infrequently - normally 1/quarter at most
 
 
