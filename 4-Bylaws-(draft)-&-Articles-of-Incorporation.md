@@ -61,4 +61,4 @@ Norms - generally
    - Feedback should occur frequently
    - Votes should occur infrequently - normally 1/quarter at most
 
-
+Here are the [Articles of Incorporation](Whats-Cookin-Articles-of-Incorporation-Final.pdf) which were filed on Sept 1, 2020 in the state of Delaware. 
