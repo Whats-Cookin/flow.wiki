@@ -1,1 +1,3 @@
-See [New Developers-Getting Started](https://docs.google.com/document/d/1uiNat-gZ-Jx1rLo6-UR-bqMt0Rm_dp5oz2lBkIh9r4o/) which for historical reasons is a google doc. Everything else should be in the code repos, though more pages may be added here in the future.
+See [New Developers-Getting Started]
+
+Everything else is in the README.md files and other docs in the repos!
