@@ -10,6 +10,6 @@ All source code is kept on Github.
 
 The [branching strategy](https://github.com/Whats-Cookin/flow/wiki/Branching-Strategy) document will give you an understanding of our branching model, commit messages, etc.
 
-If you need to perform code reviews for PRs from other team members you should follow the best practices described in [Code Review Checklist](https://github.com/Whats-Cookin/flow/wiki/Code-Review-Checklist)Code Review Checklist.
+If you need to perform code reviews for PRs from other team members you should follow the best practices described in [Code Review Checklist](https://github.com/Whats-Cookin/flow/wiki/Code-Review-Checklist).
 
 And the last but not least thing is to speak the same language with other project teammates. Just review [Glossary What's Cookin' Project](https://github.com/Whats-Cookin/flow/wiki/Glossary-What's-Cookin'-Project) to reach this aim.
