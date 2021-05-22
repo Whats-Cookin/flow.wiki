@@ -6,7 +6,7 @@ We are happy to welcome you to our project. This introductory page briefly descr
 
 To get a better understanding of what product we are aiming to create please take a look at the [Project Vision Page](https://github.com/Whats-Cookin/flow/wiki/2-Mission) which helps you to understand What's Cookin organizational structure and project goals in detail.
 
-All source code is kept on Github.
+All source code is kept on [Github](https://github.com/Whats-Cookin/).
 
 The [branching strategy](https://github.com/Whats-Cookin/flow/wiki/Branching-Strategy) document will give you an understanding of our branching model, commit messages, etc.
 
