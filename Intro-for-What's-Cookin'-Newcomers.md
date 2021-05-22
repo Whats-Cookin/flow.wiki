@@ -1,5 +1,3 @@
-# Intro for What's Cookin' Newcomers
-
 ### Dear teammate!
 We are happy to welcome you to our project. This introductory page briefly describes the main project processes and provides links to important documentation which would be helpful in your routine development responsibilities.
 
