@@ -3,7 +3,7 @@ What's Cookin' is a Benefit Corporation, with a mission of building communities 
 
 Website: [whatscookin.us](https://whatscookin.us)
 
-Demo Circle: [sample neighborhood](https://join.whatscookin.us/circle/sample_neighborhood)
+Join the app: [join.whatscookin.us](https://join.whatscookin.us)
 
 Pitch Deck: [vision](https://docs.google.com/presentation/d/1bGEfYNKVOfpQrgevDK9QlI_MRd8saOyXNm-EOM8i2vg/)
 
