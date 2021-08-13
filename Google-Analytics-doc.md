@@ -9,9 +9,7 @@ Login information
 
 Google account - whatscookin99@gmail.com
 password - WhatsCookin@99
-Wordpress - https://whatscookin.us/wp-admin/
-Username- Golda / gvelez17@gmail.com
-Password- 2DWMWntGRF6xn1Y&0Wf1IvYo
+
 https://analytics.google.com/analytics
 Analytics - login using google id and password. 
 
